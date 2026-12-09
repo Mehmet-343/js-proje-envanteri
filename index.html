@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yapılacaklar</title>
+  <link rel="stylesheet" href="style.css" />
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="Interfaces/taskModel.js"></script>
+  <script src="Components/TaskForm.js"></script>
+  <script src="Components/TaskItem.js"></script>
+  <script src="Pages/HomePage.js"></script>
+  <script>
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(React.createElement(HomePage));
+  </script>
+</body>
+</html>
